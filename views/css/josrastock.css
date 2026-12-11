@@ -1,0 +1,79 @@
+/* Stock rápido · josra */
+
+.josrastock .jst-tab-content { border-top: 0; }
+.josrastock .jst-target { margin-bottom: 12px; }
+
+.josrastock .jst-filters .form-group,
+.josrastock .jst-filters .checkbox,
+.josrastock .jst-filters .btn { margin: 0 6px 8px 0; vertical-align: middle; }
+.josrastock .jst-search .input-group { min-width: 260px; }
+
+.josrastock .jst-mode { margin: 6px 0 10px; }
+.josrastock .jst-mode .control-label { display: block; margin-bottom: 4px; }
+.josrastock .jst-mode .help-block { margin: 4px 0 0; }
+
+/* Textos según el modo */
+.josrastock .jst-help-add { display: none; }
+.josrastock.jst-mode-add .jst-help-add { display: inline; }
+.josrastock.jst-mode-add p.jst-help-add { display: block; }
+.josrastock.jst-mode-add .jst-help-set { display: none; }
+
+.josrastock .jst-count { color: #6c868e; }
+
+.josrastock .jst-table td { vertical-align: middle; }
+.josrastock .jst-col-img { width: 56px; }
+.josrastock .jst-col-img img { max-width: 45px; max-height: 45px; padding: 2px; }
+.josrastock .jst-col-id { width: 60px; }
+.josrastock .jst-col-stock { width: 80px; }
+.josrastock .jst-col-input { width: 210px; }
+
+.josrastock .jst-qty { width: 180px; }
+.josrastock .jst-qty .jst-input { text-align: center; font-weight: bold; }
+.josrastock .jst-qty.jst-saving .jst-input { opacity: .6; }
+.josrastock .jst-msg { font-size: 12px; min-height: 16px; margin-top: 2px; }
+
+.josrastock tr.jst-has-combos { cursor: pointer; }
+.josrastock tr.jst-has-combos .jst-toggle { margin-top: 4px; }
+.josrastock tr.jst-open .jst-toggle .icon-caret-right { display: inline-block; transform: rotate(90deg); }
+.josrastock tr.jst-combo td { background: #f8fbfc; }
+.josrastock tr.jst-combo .jst-col-name { padding-left: 24px; }
+.josrastock tr.jst-hit td { background: #fffbe5; }
+.josrastock tr.jst-out .jst-current { background-color: #e08f95; }
+.josrastock tr.jst-inactive .jst-col-name strong { color: #8a8a8a; }
+
+/* Móvil: cada fila pasa a ser una tarjeta con campos grandes */
+@media (max-width: 767px) {
+  .josrastock .jst-filters .form-group,
+  .josrastock .jst-filters select,
+  .josrastock .jst-search .input-group { display: block; width: 100%; min-width: 0; }
+
+  .josrastock .jst-table thead,
+  .josrastock .jst-history thead { display: none; }
+  .josrastock .jst-table,
+  .josrastock .jst-table tbody,
+  .josrastock .jst-table tr,
+  .josrastock .jst-table td,
+  .josrastock .jst-history,
+  .josrastock .jst-history tbody,
+  .josrastock .jst-history tr,
+  .josrastock .jst-history td { display: block; width: 100%; }
+
+  .josrastock .jst-table tr,
+  .josrastock .jst-history tr { border: 1px solid #dbe6e9; border-radius: 4px; margin-bottom: 10px; padding: 6px 8px; background: #fff; }
+  .josrastock .jst-table tr.jst-combo { margin-left: 14px; width: calc(100% - 14px); }
+  .josrastock .jst-table td,
+  .josrastock .jst-history td { border: 0 !important; padding: 3px 0 !important; }
+  .josrastock .jst-table td[data-label]:before,
+  .josrastock .jst-history td[data-label]:before { content: attr(data-label); display: inline-block; min-width: 90px; color: #6c868e; font-size: 12px; }
+  .josrastock .jst-table td.jst-col-img { float: right; width: auto; }
+  .josrastock .jst-table td.jst-col-id { font-size: 12px; }
+  .josrastock .jst-table td.jst-col-input:before { display: block; margin-bottom: 4px; }
+  .josrastock .jst-table td.hidden-xs { display: none !important; }
+
+  .josrastock .jst-qty,
+  .josrastock .jst-col-input { width: 100%; }
+  .josrastock .jst-qty .jst-input,
+  .josrastock .jst-qty .btn { height: 48px; font-size: 20px; }
+  .josrastock .jst-qty .btn { min-width: 56px; }
+  .josrastock .jst-msg { font-size: 14px; }
+}
